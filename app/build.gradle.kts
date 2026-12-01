@@ -25,7 +25,7 @@ android {
     sourceSets {
         getByName("main") {
             manifest.srcFile("../AndroidManifest.xml")
-            java.srcDir("..")
+            java.setSrcDirs(listOf("src/main/java", "src/main/kotlin"))
         }
     }
 }
